@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AURA — Engineered Stillness</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800;900&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="preloader">
+  <div class="pre-mark mono">Loading AURA <span class="pct" id="pre-pct">0%</span></div>
+  <div class="pre-bar"><div class="pre-bar-fill" id="pre-fill"></div></div>
+</div>
+
+<header>
+  <div class="logo">Aura</div>
+  <nav>
+    <ul>
+      <li><a href="#material">Material</a></li>
+      <li><a href="#philosophy">Design</a></li>
+      <li><a href="#specs">Specs</a></li>
+      <li><a href="#cta">Own One</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div id="hero-pin-wrap">
+  <div id="hero-stage">
+    <canvas id="canvas-bg" class="scrub"></canvas>
+    <div id="hero-vignette"></div>
+    <div id="hero-scrim"></div>
+
+    <div class="hero-type" id="hero-type">
+      <div class="hero-word blast text-3d-lg" id="hero-word-back" aria-hidden="true">
+        <span>A</span><span>U</span><span>R</span><span>A</span>
+      </div>
+      <div class="hero-tagline mono" id="hero-tagline">Engineered Stillness</div>
+    </div>
+
+    <div class="hero-front-word blast text-3d-lg" id="hero-word-front" aria-hidden="true">
+      <span>AURA</span>
+    </div>
+
+    <div id="bottle-info">
+      <span class="dot"></span>
+      <span class="mono">
+        <span class="lbl" id="bi-lbl">01 — Vacuum Core</span>
+        <span class="main" id="bi-main">Double-wall vacuum gap stops heat transfer at the source.</span>
+        <span class="stat" id="bi-stat">Cold <b>24h</b> · Hot <b>12h</b></span>
+      </span>
+    </div>
+
+    <div class="scroll-cue"><span>Scroll</span><span class="stem"><i></i></span></div>
+  </div>
+</div>
+
+<section id="material">
+  <div class="section-pad">
+    <div class="mat-head">
+      <span class="eyebrow">Material Study</span>
+      <h2>Three decisions, <em>one</em> vessel.<br>Nothing on AURA happened by accident.</h2>
+    </div>
+    <div class="mat-grid">
+      <div class="mat-card">
+        <div class="num">01</div>
+        <h3>Cold-forged shell</h3>
+        <p>A single sheet of 18/8 stainless, spun and forged under pressure rather than welded — so the wall has no seam to fail, ever.</p>
+      </div>
+      <div class="mat-card">
+        <div class="num">02</div>
+        <h3>Vacuum core</h3>
+        <p>A sealed vacuum gap between inner and outer walls stops heat transfer at the source. No gel, no foam — just absence.</p>
+      </div>
+      <div class="mat-card">
+        <div class="num">03</div>
+        <h3>Quarter-turn cap</h3>
+        <p>A precision-machined thread releases in a single quarter turn, sealed by a captured silicone ring that never leaves the cap.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="philosophy">
+  <p class="quote">
+    <span class="fade-line">Most bottles are containers.</span><br>
+    <span class="fade-line">AURA is the <em style="color:var(--signal-2);font-style:normal;">absence</em> of</span><br>
+    <span class="fade-line">everything that isn't water.</span>
+  </p>
+  <div class="quote-attrib">— Design Note, AURA Studio</div>
+</section>
+
+<section id="specs">
+  <div class="section-pad">
+    <span class="eyebrow">Specification</span>
+    <div class="specs-wrap">
+      <div class="specs-visual">
+        <img src="frames/frame_0136.jpg" alt="AURA bottle detail" loading="lazy" width="1600" height="900">
+      </div>
+      <div class="specs-list">
+        <div class="spec-row"><span class="k">Capacity</span><span class="v">750 ml</span></div>
+        <div class="spec-row"><span class="k">Material</span><span class="v">18/8 Stainless</span></div>
+        <div class="spec-row"><span class="k">Insulation</span><span class="v">Cold 24h / Hot 12h</span></div>
+        <div class="spec-row"><span class="k">Weight</span><span class="v">312 g</span></div>
+        <div class="spec-row"><span class="k">Dimensions</span><span class="v">Ø 74 mm × 262 mm</span></div>
+        <div class="spec-row"><span class="k">Cap system</span><span class="v">Quarter-turn seal</span></div>
+        <div class="spec-row"><span class="k">Finish</span><span class="v">Matte graphite / Sand</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <canvas id="particles"></canvas>
+  <div class="cta-inner">
+    <div class="cta-word text-3d-lg">AURA</div>
+    <div class="cta-sub mono">Available now — from $128</div>
+    <a href="#" class="cta-btn">Own One</a>
+  </div>
+</section>
+
+<footer>
+  <span>© 2026 AURA Studio</span>
+  <span>Engineered Stillness</span>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
